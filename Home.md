@@ -1,11 +1,11 @@
-## About
+# About
 
 **Paragliders** is a Minecraft mod inspired from the game **The Legend of Zelda: Breath of the Wild**. The mod adds **Paraglider**, and its relative contents.
 
 CurseForge: https://www.curseforge.com/minecraft/mc-mods/paragliders
 
 
-## Features
+# Features
 
  * **Paragliders!**
    * Paragliding.
@@ -46,11 +46,11 @@ CurseForge: https://www.curseforge.com/minecraft/mc-mods/paragliders
    * _Highly configurable, btw._
      * _That includes the bargains._
 
-## Config Options
+# Config Options
 
 Paraglider's config utilizes both _server config_(can be found in `world/serverconfig/`) and _common config_(can be found in `config/`). Make sure to not get confused between the two.
 
-# Server
+## Server
 
  * **ascendingWinds** [Default: `true`]
 
@@ -140,7 +140,7 @@ Paraglider's config utilizes both _server config_(can be found in `world/serverc
      * **ascendingStaminaConsumption** [Default: `-3`]
      * **idleStaminaConsumption** [Default: `20`]
 
-# Common
+## Common
 
  * [features]
 
