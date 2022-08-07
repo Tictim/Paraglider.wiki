@@ -160,9 +160,12 @@ Paraglider's config utilizes both _server config_(can be found in `world/serverc
 
      For those who want to remove all structures added by this mod. Requires restart.
 
+     * **NOTE!** As of 1.18 and above, this config no longer prevents structures from spawning. The only effect it has is preventing village structures, like Goddess Statue and Horned Statue in village.
+       As a workaround, you can disable the structures using datapacks; empty `has_structure` tags associated with unwanted structures.
+
    * **spiritOrbGens** [Default: `true`]
 
-     For those who wants to remove entirety of Spirit Orbs generated from chests, more specifically...
+     For those who want to remove entirety of Spirit Orbs generated from chests, more specifically...
 
      * Spirit Orbs generated in various chests
      * Spirit Orbs dropped by spawners and such
@@ -171,6 +174,6 @@ Paraglider's config utilizes both _server config_(can be found in `world/serverc
 
    * **staminaVessels** [Default: `true`]
 
-     For those who wants to remove entirety of Stamina Vessels from the game, more specifically...
+     For those who want to remove entirety of Stamina Vessels from the game, more specifically...
 
      * Bargains using Stamina Vessels (custom recipes won't be affected)
