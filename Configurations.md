@@ -21,11 +21,11 @@ This is the main config file that controls the majority of feature adjustments.
 
 ## Uncategorized
 
-### 🔷 ascendingWinds [Default: `true`] ![Static Badge](https://img.shields.io/badge/20.x-green)
+#### 🔷 ascendingWinds [Default: `true`] ![Static Badge](https://img.shields.io/badge/20.x-green)
 
 Fire will float you upward.
 
-### 🔷 windSources [Default: `"fire", "campfire#lit=true", "soul_campfire#lit=true"`] ![Static Badge](https://img.shields.io/badge/20.x-green)
+#### 🔷 windSources [Default: `"fire", "campfire#lit=true", "soul_campfire#lit=true"`] ![Static Badge](https://img.shields.io/badge/20.x-green)
 
 You can customize which block produces wind.
 Write each blockstate to one of this format:
@@ -37,23 +37,23 @@ Same property cannot be specified multiple times. Wind sources with any invalid 
 
 ![Static Badge](https://img.shields.io/badge/21.x%2B-blue) Wind source is now controlled by datapack.
 
-### 🔷 updraft [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 updraft [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 If `true`, wind sources will generate updrafts that interact with Paraglider.
 Wind sources and strength (i.e. height) of the updraft created can be adjusted with datapacks.
 See online docs for more information: (work in progress)
 
-### 🔷 paraglidingSpeed [Default: `1.0`, Range: `0.2 ~ 10.0`]
+#### 🔷 paraglidingSpeed [Default: `1.0`, Range: `0.2 ~ 10.0`]
 
 Multiplier to horizontal movement speed while paragliding.
 Value of 0.5 means 50% of the speed, 2.0 means two times the speed and so forth.
 
-### 🔷 paragliderDurability [Default: `0`, Range: `0 ~`]
+#### 🔷 paragliderDurability [Default: `0`, Range: `0 ~`]
 
 Durability of Paragliders. Set to zero to disable durability.
 
 
-### 🔷 paragliderInTowersOfTheWild [Default: `DEFAULT`]
+#### 🔷 paragliderInTowersOfTheWild [Default: `DEFAULT`]
 Configurable option for Towers of the Wild compat feature. Can be ignored if Towers of the Wild is not installed.
 - `DEFAULT`: Default option, spawn Deku Leaf in ocean tower chests and Paraglider in normal tower chests
 - `DISABLE`: Don't spawn anything
@@ -62,13 +62,13 @@ Configurable option for Towers of the Wild compat feature. Can be ignored if Tow
 
 ## spiritOrbs
 
-### 🔷 enderDragonDropsVessel [Default: `true`]
+#### 🔷 enderDragonDropsVessel [Default: `true`]
 
 If `true`, Ender Dragon will drop heart container(stamina vessel if heart container is disabled) upon death.
 
 The vessel reward is per-player, meaning every player participated in the fight will get one vessel each.
 
-### 🔷 enderDragonVesselSpawnsOnPodium [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 enderDragonVesselSpawnsOnPodium [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 If `true`, heart container/stamina vessel dropped by Ender Dragon will spawn on top of the end podium (the ending portal).
 
@@ -76,39 +76,39 @@ If `false`, it will be instead given directly to players.
 
 This option does not change the amount of vessels given to each player. Intended as a compatibility feature for mods that change end podium location.
 
-### 🔷 witherDropsVessel [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 witherDropsVessel [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 If `true`, Wither will drop heart container(stamina vessel if heart container is disabled) upon death.
 
 (Note: in 20.x this adjustment is available as a datapack.)
 
-### 🔷 raidGivesVessel [Default: `true`]
+#### 🔷 raidGivesVessel [Default: `true`]
 
 If `true`, Raids will give heart container(stamina vessel if heart container is disabled) upon victory.
 
 The vessel reward is per-player, meaning every player participated in the Raid will get one vessel each.
 
-### 🔷 elderGuardianDropsSpiritOrb [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 elderGuardianDropsSpiritOrb [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 If `true`, Elder Guardian will drop a Spirit Orb upon death.
 
-### 🔷 spawnerSpiritOrbDrops [Default: `2`, Range: `0 ~ 64`] ![Static Badge](https://img.shields.io/badge/20.x-green)
+#### 🔷 spawnerSpiritOrbDrops [Default: `2`, Range: `0 ~ 64`] ![Static Badge](https://img.shields.io/badge/20.x-green)
 
 Amount of Spirit Orbs dropped from spawners.
 
-### 🔷 spawnerSpiritOrbDrops [Default: `1.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 spawnerSpiritOrbDrops [Default: `1.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 Amount of Spirit Orbs dropped from spawners. Fractional values are treated as a chanced drop, in addition to whole values which is guaranteed to drop.
 
-### 🔷 trialSpiritOrbDrops [Default: `2.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 trialSpiritOrbDrops [Default: `2.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 Amount of Spirit Orbs dropped from completing trial. Fractional values are treated as a chanced drop, in addition to whole values which is guaranteed to drop.
 
-### 🔷 ominousTrialSpiritOrbDrops [Default: `4.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 ominousTrialSpiritOrbDrops [Default: `4.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 Amount of Spirit Orbs dropped from completing ominous trial. Fractional values are treated as a chanced drop, in addition to whole values which is guaranteed to drop.
 
-### 🔷 spiritOrbLoots [Default: `true`]
+#### 🔷 spiritOrbLoots [Default: `true`]
 
 If `true`, various types of chest will have chances of having Spirit Orbs inside.
 
@@ -116,44 +116,44 @@ Does not change contents of already generated chests.
 
 ## vessels
 
-### 🔷 startingHearts [Default: `10`, Range: `1 ~ 512` ![Static Badge](https://img.shields.io/badge/20.x-green) `1 ~` ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)]
+#### 🔷 startingHearts [Default: `10`, Range: `1 ~ 512` ![Static Badge](https://img.shields.io/badge/20.x-green) `1 ~` ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)]
 
 Starting health points measured in number of hearts.
 
-### 🔷 maxHeartContainers [Default: `20`, Range: `0 ~ 512` ![Static Badge](https://img.shields.io/badge/20.x-green) `0 ~` ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)]
+#### 🔷 maxHeartContainers [Default: `20`, Range: `0 ~ 512` ![Static Badge](https://img.shields.io/badge/20.x-green) `0 ~` ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)]
 
 Maximum amount of Heart Containers one player can consume.
 Do note that the maximum health point is capped at value of 1024 (or 512 hearts) by Minecraft's default
 attribute system; without modifying these limits, Heart Containers won't give you extra hearts beyond that.
 
-### 🔷 maxStamina [Default: `3000`, Range: `0 ~`] ![Static Badge](https://img.shields.io/badge/20.x-green)
+#### 🔷 maxStamina [Default: `3000`, Range: `0 ~`] ![Static Badge](https://img.shields.io/badge/20.x-green)
 
 Maximum amount of stamina Player can get. Do note that one third of this value is equal to one stamina wheel.
 
-### 🔷 startingStamina [Default: `1000`, Range: `0 ~`]
+#### 🔷 startingStamina [Default: `1000`, Range: `0 ~`]
 
 Amount of stamina Player starts with. Values higher than `maxStamina` doesn't work.
 If you want to make this value displayed as exactly one stamina wheel, you have to make this value one third of `maxStamina`. ![Static Badge](https://img.shields.io/badge/20.x-green)
 
 Amount of stamina players start with. One full stamina wheel is equivalent to 1000 stamina. ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
-### 🔷 maxStaminaVessels [Default: `10`, Range: `0 ~`]
+#### 🔷 maxStaminaVessels [Default: `10`, Range: `0 ~`]
 
 Stamina Vessels players need to obtain max out stamina. More vessels means lesser stamina increase per vessel. ![Static Badge](https://img.shields.io/badge/20.x-green)
 
 Maximum amount of Stamina Vessels one player can consume. Higher value = higher maximum stamina. ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
-### 🔷 staminaIncreasePerVessel [Default: `200`, Range: `0 ~`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 staminaIncreasePerVessel [Default: `200`, Range: `0 ~`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 Stamina increase per vessel. One full stamina wheel is equivalent to 1000 stamina.
 
 ## stamina
 
-### 🔷 paraglidingConsumesStamina [Default `true`]
+#### 🔷 paraglidingConsumesStamina [Default `true`]
 
 Paragliding will consume stamina. Run `/paraglider reloadPlayerStates` after change.
 
-### 🔷 runningAndSwimmingConsumesStamina [Default: `false`]
+#### 🔷 runningAndSwimmingConsumesStamina [Default: `false`]
 
 Certain non-paragliding actions, such as running and swimming, will consume stamina. Run `/paraglider reloadPlayerStates` after change.
 
@@ -167,7 +167,7 @@ Easy to access switches to toggle side features on and off.
 
 Most of them requires server restart or datapack reload. All of them, actually.
 
-### 🔷 spiritOrbGens [Default: `true`]
+#### 🔷 spiritOrbGens [Default: `true`]
 
 For those who wants to remove Spirit Orbs generated in the world, more specifically...
   * Spirit Orbs generated in various chests
@@ -175,7 +175,7 @@ For those who wants to remove Spirit Orbs generated in the world, more specifica
 
 Note that bargain recipe for Heart Containers/Stamina Vessels will persist, even if this option is disabled.
 
-### 🔷 heartContainers [Default: `true`]
+#### 🔷 heartContainers [Default: `true`]
 
 For those who wants to remove entirety of Heart Containers from the game, more specifically...
   * Heart Containers obtained by "challenges" (i.e. Killing dragon, wither, raid)
@@ -183,18 +183,18 @@ For those who wants to remove entirety of Heart Containers from the game, more s
 
 Note that if this option is disabled while staminaVessels is enabled, "challenges" will drop Stamina Vessels instead.
 
-### 🔷 staminaVessels [Default: `true`]
+#### 🔷 staminaVessels [Default: `true`]
 
 For those who wants to remove entirety of Stamina Vessels from the game, more specifically...
   * Bargains using Stamina Vessels (custom recipes won't be affected)
 
-### 🔷 structures [Default: `true`] ![Static Badge](https://img.shields.io/badge/20.x-green)
+#### 🔷 structures [Default: `true`] ![Static Badge](https://img.shields.io/badge/20.x-green)
 
 For those who wants to remove all* structures added by this mod. Requires restart.
 
 *: Note that the structures generated in other places are **NOT** disabled by this option, and requires a datapack to remove.
 
-### 🔷 villageStructures [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+#### 🔷 villageStructures [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
 
 For those who wants to remove village structures added by this mod. Requires datapack reload.
 
