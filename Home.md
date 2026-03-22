@@ -1,6 +1,6 @@
 # About
 
-**Paragliders** is a Minecraft mod inspired from the game **The Legend of Zelda: Breath of the Wild**. The mod adds **Paraglider**, and its related contents.
+**Paraglider** is a mod focused around recreation of the **Paraglider**, an item in **Legend of Zelda: Breath of the Wild**, and its surrounding systems.
 
 CurseForge: https://www.curseforge.com/minecraft/mc-mods/paragliders
 
