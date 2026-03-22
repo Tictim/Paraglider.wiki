@@ -86,7 +86,7 @@ Each bargain recipe adds one entry to the set bargain catalog. Bargain recipes h
 
 A bargain type denotes a unique type of bargain recipe catalog. When the bargain UI is opened, the game uses ID of the bargain type to choose the right recipes for the catalog.
 
-Adding a new bargain type needs a JSON file at location `[datapack namespace]/paraglider/bargain_types/[bargain type name].json`. The corresponding ID of the bargain type will be `[datapack namespace]:[bargain type name]`.
+Adding a new bargain type needs a JSON file at location `[datapack namespace]/paraglider/bargain_types/[bargain type name].json`. The corresponding ID of the bargain type will be `[datapack namespace]:[bargain type name]`. Subdirectories are also valid location.
 
 * For example, JSON file of default bargain type `paraglider:goddess_statue` is located at `paraglider/paraglider/bargain_types/goddess_statue.json`.
 
