@@ -166,23 +166,6 @@ Below is a list of tags returned by bargain recipe.
 
 Also note that, for custom bargain recipes, it is possible for other strings to be used as reasons.
 
-## JSON Format ![Static Badge](https://img.shields.io/badge/20.x-green) ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
-
-```jsonc
-{
-  "dialog": { // text component
-    "translate": "bargain.dialog.goddess_statue.failure.not_enough_items.0"
-  },
-  "weight": 1, // optional, default: 1
-  "tag": [ // bargain recipe tags, optional
-    "gives_heart_container"
-  ],
-  "reason": [ // bargain failure reasons, optional
-    "not_enough_items"
-  ]
-}
-```
-
 ## Example
 
 Let's look into how dialog selection works with an example.
@@ -252,3 +235,20 @@ If a player has a Heart Container and a diamond, but no Stamina Vessels:
 * Dialog C can't be displayed, since the failure reason doesn't have `not_enough_hearts`.
 * Dialog D can't be displayed, since the failure reason doesn't have `not_enough_items` nor `not_enough_hearts`.
 * Dialog E can't be displayed, since at least one non-fallback dialog is valid.
+
+## JSON Format ![Static Badge](https://img.shields.io/badge/20.x-green) ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+
+```jsonc
+{
+  "dialog": { // text component
+    "translate": "bargain.dialog.goddess_statue.failure.not_enough_items.0"
+  },
+  "weight": 1, // optional, default: 1
+  "tag": [ // bargain recipe tags, optional
+    "gives_heart_container"
+  ],
+  "reason": [ // bargain failure reasons, optional
+    "not_enough_items"
+  ]
+}
+```
