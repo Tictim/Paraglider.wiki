@@ -5,7 +5,3 @@
 CurseForge: https://www.curseforge.com/minecraft/mc-mods/paragliders
 
 Modrinth: https://modrinth.com/mod/paragliders
-
-# Online Docs
-
-* [[Configurations]]
