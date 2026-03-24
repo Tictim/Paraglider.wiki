@@ -12,3 +12,5 @@ This online docs contain features found in 20.x version of Paraglider and onward
 | - | - |
 | ![Static Badge](https://img.shields.io/badge/20.x-green) | Feature only applies to 20.x |
 | ![Static Badge](https://img.shields.io/badge/21.x-blue) | Feature only applies to 21.x |
+| ![Static Badge](https://img.shields.io/badge/until-version-white) | Feature only applies up to `version` |
+| ![Static Badge](https://img.shields.io/badge/from-version-white) | Feature only applies from `version` |
