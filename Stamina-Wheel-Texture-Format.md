@@ -35,7 +35,7 @@ Stamina wheel widget has a size of 20 * 20 (in standard pixels). Extra stamina w
 
 # Legacy Texture Format ![Static Badge](https://img.shields.io/badge/until-21.x-blue)
 
-The stamina wheel texture consists of 4 files, with locations as listed below. Note that all the textures are pure white.
+The stamina wheel texture consists of 4 files, with locations as listed below. Note that all the textures are pure white; legacy stamina wheel widget doesn't distinguish background and foreground parts. Instead, they are constructed using the same base texture.
 
 | Path | Description |
 | - | - |
