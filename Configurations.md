@@ -35,9 +35,9 @@ Write each blockstate to one of this format:
 ```
 Same property cannot be specified multiple times. Wind sources with any invalid part will be excluded.
 
-![Static Badge](https://img.shields.io/badge/21.x%2B-blue) Wind source is now controlled by datapack.
+![Static Badge](https://img.shields.io/badge/21.x-blue) Wind source is now controlled by datapack.
 
- - **updraft** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **updraft** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 If `true`, wind sources will generate updrafts that interact with Paraglider.
 Wind sources and strength (i.e. height) of the updraft created can be adjusted with datapacks.
@@ -68,7 +68,7 @@ If `true`, Ender Dragon will drop heart container(stamina vessel if heart contai
 
 The vessel reward is per-player, meaning every player participated in the fight will get one vessel each.
 
- - **enderDragonVesselSpawnsOnPodium** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **enderDragonVesselSpawnsOnPodium** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 If `true`, heart container/stamina vessel dropped by Ender Dragon will spawn on top of the end podium (the ending portal).
 
@@ -76,7 +76,7 @@ If `false`, it will be instead given directly to players.
 
 This option does not change the amount of vessels given to each player. Intended as a compatibility feature for mods that change end podium location.
 
- - **witherDropsVessel** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **witherDropsVessel** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 If `true`, Wither will drop heart container(stamina vessel if heart container is disabled) upon death.
 
@@ -88,7 +88,7 @@ If `true`, Raids will give heart container(stamina vessel if heart container is 
 
 The vessel reward is per-player, meaning every player participated in the Raid will get one vessel each.
 
- - **elderGuardianDropsSpiritOrb** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **elderGuardianDropsSpiritOrb** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 If `true`, Elder Guardian will drop a Spirit Orb upon death.
 
@@ -96,15 +96,15 @@ If `true`, Elder Guardian will drop a Spirit Orb upon death.
 
 Amount of Spirit Orbs dropped from spawners.
 
- - **spawnerSpiritOrbDrops** [Default: `1.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **spawnerSpiritOrbDrops** [Default: `1.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 Amount of Spirit Orbs dropped from spawners. Fractional values are treated as a chanced drop, in addition to whole values which is guaranteed to drop.
 
- - **trialSpiritOrbDrops** [Default: `2.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **trialSpiritOrbDrops** [Default: `2.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 Amount of Spirit Orbs dropped from completing trial. Fractional values are treated as a chanced drop, in addition to whole values which is guaranteed to drop.
 
- - **ominousTrialSpiritOrbDrops** [Default: `4.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **ominousTrialSpiritOrbDrops** [Default: `4.0`, Range: `0.0 ~ 64.0`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 Amount of Spirit Orbs dropped from completing ominous trial. Fractional values are treated as a chanced drop, in addition to whole values which is guaranteed to drop.
 
@@ -116,11 +116,11 @@ Does not change contents of already generated chests.
 
 ## vessels
 
- - **startingHearts** [Default: `10`, Range: `1 ~ 512` ![Static Badge](https://img.shields.io/badge/20.x-green) `1 ~` ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)]
+ - **startingHearts** [Default: `10`, Range: `1 ~ 512` ![Static Badge](https://img.shields.io/badge/20.x-green) `1 ~` ![Static Badge](https://img.shields.io/badge/21.x-blue)]
 
 Starting health points measured in number of hearts.
 
- - **maxHeartContainers** [Default: `20`, Range: `0 ~ 512` ![Static Badge](https://img.shields.io/badge/20.x-green) `0 ~` ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)]
+ - **maxHeartContainers** [Default: `20`, Range: `0 ~ 512` ![Static Badge](https://img.shields.io/badge/20.x-green) `0 ~` ![Static Badge](https://img.shields.io/badge/21.x-blue)]
 
 Maximum amount of Heart Containers one player can consume.
 Do note that the maximum health point is capped at value of 1024 (or 512 hearts) by Minecraft's default
@@ -135,15 +135,15 @@ Maximum amount of stamina Player can get. Do note that one third of this value i
 Amount of stamina Player starts with. Values higher than `maxStamina` doesn't work.
 If you want to make this value displayed as exactly one stamina wheel, you have to make this value one third of `maxStamina`. ![Static Badge](https://img.shields.io/badge/20.x-green)
 
-Amount of stamina players start with. One full stamina wheel is equivalent to 1000 stamina. ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+Amount of stamina players start with. One full stamina wheel is equivalent to 1000 stamina. ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
  - **maxStaminaVessels** [Default: `10`, Range: `0 ~`]
 
 Stamina Vessels players need to obtain max out stamina. More vessels means lesser stamina increase per vessel. ![Static Badge](https://img.shields.io/badge/20.x-green)
 
-Maximum amount of Stamina Vessels one player can consume. Higher value = higher maximum stamina. ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+Maximum amount of Stamina Vessels one player can consume. Higher value = higher maximum stamina. ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
- - **staminaIncreasePerVessel** [Default: `200`, Range: `0 ~`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **staminaIncreasePerVessel** [Default: `200`, Range: `0 ~`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 Stamina increase per vessel. One full stamina wheel is equivalent to 1000 stamina.
 
@@ -194,7 +194,7 @@ For those who wants to remove all* structures added by this mod. Requires restar
 
 *: Note that the structures generated in other places are **NOT** disabled by this option, and requires a datapack to remove.
 
- - **villageStructures** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+ - **villageStructures** [Default: `true`] ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 For those who wants to remove village structures added by this mod. Requires datapack reload.
 
@@ -222,12 +222,12 @@ To apply the changes made to the config, use the following command: `/paraglider
 
 Some features may require datapack for adjustment. Notably, disabling non-village structures requires a datapack to overwrite `has_structure` tags for the respective worldgen structure entries. On Forge and NeoForge, various loot drops can be adjusted using datapack as well, such as adding 1 in 10 roll for spawner's Spirit Orb loot modifier to further reduce the drops, as demonstrated in [ClockwerkKaiser's datapack](https://www.curseforge.com/minecraft/customization/paragliders-spirit-orb-drop-rate-datapackl). For other examples, refer to Paraglider's own datapack contents in the mod jar file.
 
-![Static Badge](https://img.shields.io/badge/21.x%2B-blue) The usage of aforementioned spawner drop adjustment can be considered obsolete, as you can now use fractional values in config file for the same effect. But you can still apply the same method to other loot modifier entries.
+![Static Badge](https://img.shields.io/badge/21.x-blue) The usage of aforementioned spawner drop adjustment can be considered obsolete, as you can now use fractional values in config file for the same effect. But you can still apply the same method to other loot modifier entries.
 
 Some other features are also available in datapack.
 * Cosmetic recipes (Transforming one item to another, not consuming other ingredients; used by exchanging Paraglider with Deku Leaf, and variants of Goddess Statues.)
 * Bargain recipes (UI-based exchange system, interoperable with Heart Container and Stamina Vessel. Used by Goddess Statues and Horned Statue)
 * Bargain types (New type of bargain in addition to Goddess Statue and Horned Statue. Opening up the bargain UI requires command `/paraglider bargain start` or code.)
-* ![Static Badge](https://img.shields.io/badge/21.x%2B-blue) Wind sources (Blocks that produce updraft wind. Can match blocks with either blockstate or block tag, and adjust wind height.)
+* ![Static Badge](https://img.shields.io/badge/21.x-blue) Wind sources (Blocks that produce updraft wind. Can match blocks with either blockstate or block tag, and adjust wind height.)
     * ![Static Badge](https://img.shields.io/badge/20.x-green) This option is available under server config. Adjusting wind height isn't possible, however.
-* ![Static Badge](https://img.shields.io/badge/21.x%2B-blue) While not being a full-fledged feature on itself, blocks added to block tag `paraglider:wind_can_pass_through` lets through updraft wind from below. By default, Copper Grates are in this block tag.
+* ![Static Badge](https://img.shields.io/badge/21.x-blue) While not being a full-fledged feature on itself, blocks added to block tag `paraglider:wind_can_pass_through` lets through updraft wind from below. By default, Copper Grates are in this block tag.
