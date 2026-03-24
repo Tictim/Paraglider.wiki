@@ -220,7 +220,7 @@ To apply the changes made to the config, use the following command: `/paraglider
 
 # Datapacks
 
-Some features may require datapack for adjustment. Notably, disabling non-village structures requires a datapack to overwrite `has_structure` tags for the respective worldgen structure entries. On Forge and NeoForge, various loot drops can be adjusted using datapack as well, such as adding 1 in 10 roll for spawner's Spirit Orb loot modifier to further reduce the drops, as demonstrated by [ClockwerkKaiser's datapack](https://www.curseforge.com/minecraft/customization/paragliders-spirit-orb-drop-rate-datapackl). For other examples, refer to Paraglider's own datapack contents in the mod jar file.
+Some features may require datapack for adjustment. Notably, disabling non-village structures requires a datapack to overwrite `has_structure` tags for the respective worldgen structure entries. On Forge and NeoForge, various loot drops can be adjusted using datapack as well, such as adding 1 in 10 roll for spawner's Spirit Orb loot modifier to further reduce the drops, as demonstrated in [ClockwerkKaiser's datapack](https://www.curseforge.com/minecraft/customization/paragliders-spirit-orb-drop-rate-datapackl). For other examples, refer to Paraglider's own datapack contents in the mod jar file.
 
 ![Static Badge](https://img.shields.io/badge/21.x%2B-blue) The usage of aforementioned spawner drop adjustment can be considered obsolete, as you can now use fractional values in config file for the same effect. But you can still apply the same method to other loot modifier entries.
 
