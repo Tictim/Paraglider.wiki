@@ -230,3 +230,4 @@ Some other features are also available in datapack.
 * Bargain types (New type of bargain in addition to Goddess Statue and Horned Statue. Opening up the bargain UI requires command `/paraglider bargain start` or code.)
 * ![Static Badge](https://img.shields.io/badge/21.x%2B-blue) Wind sources (Blocks that produce updraft wind. Can match blocks with either blockstate or block tag, and adjust wind height.)
     * ![Static Badge](https://img.shields.io/badge/20.x-green) This option is available under server config. Adjusting wind height isn't possible, however.
+* ![Static Badge](https://img.shields.io/badge/21.x%2B-blue) While not being a full-fledged feature on itself, blocks added to block tag `paraglider:wind_can_pass_through` lets through updraft wind from below. By default, Copper Grates are in this block tag.
