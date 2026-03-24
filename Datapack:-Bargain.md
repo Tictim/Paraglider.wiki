@@ -4,7 +4,7 @@ Bargain is UI-based exchange system used by Goddess Statues and Horned Statue. M
 
 Each bargain recipe adds one entry to the set bargain catalog. Bargain recipes have list of demands and offers, which can be an item, Heart Container, Stamina Vessel, or Essence (player bound pseudo-currency used by Horned Statue).
 
-## JSON Format ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+## JSON Format ![Static Badge](https://img.shields.io/badge/21.x-blue)
 
 ```jsonc
 {
@@ -90,7 +90,7 @@ Adding a new bargain type needs a JSON file at location `[datapack namespace]/pa
 
 * For example, JSON file of default bargain type `paraglider:goddess_statue` is located at `paraglider/paraglider/bargain_types/goddess_statue.json`.
 
-## JSON Format ![Static Badge](https://img.shields.io/badge/20.x-green) ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+## JSON Format
 
 ```jsonc
 {
@@ -236,7 +236,7 @@ If a player has a Heart Container and a diamond, but no Stamina Vessels:
 * Dialog D can't be displayed, since the failure reason doesn't have `not_enough_items` nor `not_enough_hearts`.
 * Dialog E can't be displayed, since at least one non-fallback dialog is valid.
 
-## JSON Format ![Static Badge](https://img.shields.io/badge/20.x-green) ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+## JSON Format
 
 ```jsonc
 {
