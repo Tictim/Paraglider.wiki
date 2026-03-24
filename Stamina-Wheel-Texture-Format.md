@@ -44,7 +44,7 @@ The stamina wheel texture consists of 4 files, with locations as listed below. N
 | `paraglider/textures/stamina/third.png` | Third layer (outermost) of the stamina wheel |
 | `paraglider/textures/stamina/extra.png` ![Static Badge](https://img.shields.io/badge/21.x-blue) | A layer of extra stamina wheel (yellow stamina wheels gained from Enduring Elixir) |
 
-A stamina wheel is drawn by combining each individual layers. For each layer, the textures are tinted with specific color to create the appearances like normal green color, blinking, and even transparent background.
+A stamina wheel is drawn by combining each individual layers. For each layer, the textures are tinted with specific color to create the appearances like normal green color, blinking, transparent background, etc..
 
 ![Static Badge](https://img.shields.io/badge/20.x-green) The "max stamina" defined by the config will always equal the total amount of stamina of three whole wheels. Thus, it is necessary for the initial stamina to exactly equal one third of the max stamina, if one wants initial stamina to be displayed one whole wheel.
 
