@@ -46,7 +46,7 @@ The stamina wheel texture consists of 4 files, with locations as listed below. N
 
 A stamina wheel is drawn by combining each individual layers. For each layer, the textures are tinted with specific color to create the appearances like normal green color, blinking, transparent background, etc..
 
-![Static Badge](https://img.shields.io/badge/20.x-green) The "max stamina" defined by the config will always equal the total amount of stamina of three whole wheels. Thus, it is necessary for the initial stamina to exactly equal one third of the max stamina, if one wants initial stamina to be displayed one whole wheel.
+![Static Badge](https://img.shields.io/badge/20.x-green) The "max stamina" defined by the config will always equal the total amount of stamina of three whole wheels. Thus, it is necessary for the initial stamina to exactly equal one third of the max stamina, if one wants initial stamina to be displayed as one whole wheel.
 
 ![Static Badge](https://img.shields.io/badge/21.x-blue) One layer of wheel always equals 1,000 stamina. With default config options the most amount of stamina a player can get is 3,000, or 3 full wheels, but it is possible for a player to gain additional stamina with altered config options, or external max. stamina sources. Max. stamina exceeding 3 wheels will be displayed with "colored wheel" mode, in which the third (outermost) wheel will be tinted with predefined set of colors, along with a number indicator, to display 4 or more wheels equivalent of stamina value to player without drawing any extra wheels.
 
