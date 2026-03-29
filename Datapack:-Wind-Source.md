@@ -85,7 +85,7 @@ Note that exceedingly tall height could lead to performance degradation, even if
 
 Normally this check runs every 4 ticks, only server-side, only when player is actively paragliding, on a very small subset of the game world, using a not-that-inefficient-probably-maybe-hopefully logic, so my guess is your computer will probably be okay if you just want to crank up wind height to 2x. But consider this a warning before you try a half world sized wind column.
 
-# JSON Format ![Static Badge](https://img.shields.io/badge/21.x%2B-blue)
+# JSON Format ![Static Badge](https://img.shields.io/badge/from-21.x-blue)
 
 ```jsonc
 {
