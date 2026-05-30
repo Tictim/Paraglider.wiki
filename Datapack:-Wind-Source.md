@@ -2,7 +2,25 @@
 
 Wind source is a matcher for blocks that produces updraft wind. By default, only fires and lit campfires can produce updraft. But datapacks can add wind sources for any blocks, with adjustable wind height, as well as modifying preexisting wind sources of fires and campfires.
 
-Wind source JSON should be at location `[datapack namespace]/paraglider/wind_sources/[wind source name].json`. Name of the wind source does not affect any behavior. All JSON files under `paraglider/wind_sources/` directory (or its subdirectory) will be read as wind source.
+Wind source JSON should be placed at location `[datapack namespace]/paraglider/wind_sources/[wind source name].json`. The name of the wind source does not affect any in-game behavior. All JSON files under `paraglider/wind_sources/` directory (or its subdirectory) will be read as wind source.
+
+# JSON Format ![Static Badge](https://img.shields.io/badge/from-21.x-blue)
+
+```jsonc
+{
+  "conditions": { // wind source condition
+    "block": [
+      "minecraft:campfire",
+      "minecraft:soul_campfire"
+    ],
+    "properties": {
+      "lit": "true"
+    }
+  },
+
+  "height": 10 // optional, default: 10
+}
+```
 
 # Conditions
 
@@ -85,20 +103,3 @@ Note that exceedingly tall height could lead to performance degradation, even if
 
 Normally this check runs every 4 ticks, only server-side, only when player is actively paragliding, on a very small subset of the game world, using a not-that-inefficient-probably-maybe-hopefully logic, so my guess is your computer will probably be okay if you just want to crank up wind height to 2x. But consider this a warning before you try a half world sized wind column.
 
-# JSON Format ![Static Badge](https://img.shields.io/badge/from-21.x-blue)
-
-```jsonc
-{
-  "conditions": { // wind source condition
-    "block": [
-      "minecraft:campfire",
-      "minecraft:soul_campfire"
-    ],
-    "properties": {
-      "lit": "true"
-    }
-  },
-
-  "height": 10 // optional, default: 10
-}
-```
