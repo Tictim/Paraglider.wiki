@@ -4,7 +4,7 @@ Wind source is a matcher for blocks that produces updraft wind. By default, only
 
 Wind source JSON should be placed at location `[datapack namespace]/paraglider/wind_sources/[wind source name].json`. The name of the wind source does not affect any in-game behavior. All JSON files under `paraglider/wind_sources/` directory (or its subdirectory) will be read as wind source.
 
-# JSON Format ![Static Badge](https://img.shields.io/badge/from-21.x-blue)
+# JSON Format
 
 ```jsonc
 {
