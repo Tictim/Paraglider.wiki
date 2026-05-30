@@ -47,7 +47,9 @@ You can also match multiple blocks with array. The condition below matches both 
 }
 ```
 
-Some blocks have some states that looks like it could produce updraft wind, while other states that makes little sense to do so. In such cases, you can use property matches to narrow down the specific states. The condition below only matches campfires that are lit. In other words, it only matches block state that has `lit=true` key-value pair.
+Some blocks contain specific states that look like they could produce updraft wind, but not for all states. Campfire block is an example of this, which has a state representation of lit/unlit state in one block. It would make little sense if the block would be treated a valid wind source while extinguished.
+
+In such cases, you can use property matches to narrow down the desired states. The condition below only matches campfires that are lit. In other words, it only matches block state that has `lit=true` key-value pair.
 
 ```jsonc
 {
@@ -97,9 +99,8 @@ One wind source can contain multiple conditions. In this scenario, blocks that m
 
 # Height
 
-Height of the wind can be adjusted per file basis. If same block state is matched by two wind sources with different height, higher value is used.
+Height of the wind can be adjusted per file basis. If a block state is matched by two wind sources with different height, higher value is used.
 
 Note that exceedingly tall height could lead to performance degradation, even if the tall wind source doesn't occur in the world at the moment. Higher maximum wind height means Paraglider needs to traverse more blocks to ensure no wind source is left unchecked, and thus increasing computational cost per increase in maximum height among wind sources.
 
 Normally this check runs every 4 ticks, only server-side, only when player is actively paragliding, on a very small subset of the game world, using a not-that-inefficient-probably-maybe-hopefully logic, so my guess is your computer will probably be okay if you just want to crank up wind height to 2x. But consider this a warning before you try a half world sized wind column.
-
