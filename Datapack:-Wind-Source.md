@@ -49,7 +49,7 @@ You can also match multiple blocks with array. The condition below matches both 
 
 Some blocks contain specific states that look like they could produce updraft wind, but not for all states. Campfire block is an example of this, which contains both lit and unlit state. It would make little sense if the block would be treated a valid wind source while extinguished.
 
-In such cases, you can use property matches to narrow down the desired states. The condition below only matches campfires that are lit. In other words, it only matches block state that has `lit=true` key-value pair.
+In such cases, you can use property matches to narrow down the desired states. The condition below only matches block state that has `lit=true` key-value pair. In other words, it only matches campfires that are lit.
 
 ```jsonc
 {
