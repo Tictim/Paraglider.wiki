@@ -41,7 +41,7 @@ Same property cannot be specified multiple times. Wind sources with any invalid 
 
 If `true`, wind sources will generate updrafts that interact with Paraglider.
 Wind sources and strength (i.e. height) of the updraft created can be adjusted with datapacks.
-See online docs for more information: (work in progress)
+See [online docs](https://github.com/Tictim/Paraglider/wiki/Datapack:-Wind-Source) for more information.
 
  - **paraglidingSpeed** [Default: `1.0`, Range: `0.2 ~ 10.0`]
 
@@ -224,10 +224,10 @@ Some features may require datapack for adjustment. Notably, disabling non-villag
 
 ![Static Badge](https://img.shields.io/badge/from-21.x-blue) The usage of aforementioned spawner drop adjustment can be considered obsolete, as you can now use fractional values in config file for the same effect. But you can still apply the same method to other loot modifier entries.
 
-Some other features are also available in datapack.
-* Cosmetic recipes (Transforming one item to another, not consuming other ingredients; used by exchanging Paraglider with Deku Leaf, and variants of Goddess Statues.)
-* Bargain recipes (UI-based exchange system, interoperable with Heart Container and Stamina Vessel. Used by Goddess Statues and Horned Statue)
-* Bargain types (New type of bargain in addition to Goddess Statue and Horned Statue. Opening up the bargain UI requires command `/paraglider bargain start` or code.)
-* ![Static Badge](https://img.shields.io/badge/from-21.x-blue) Wind sources (Blocks that produce updraft wind. Can match blocks with either blockstate or block tag, and adjust wind height.)
+Some other features available in datapacks include:
+* [Cosmetic recipes](https://github.com/Tictim/Paraglider/wiki/Datapack:-Cosmetic-Recipe) (Transforming one item to another, not consuming other ingredients; used by exchanging Paraglider with Deku Leaf, and variants of Goddess Statues.)
+* [Bargain recipes](https://github.com/Tictim/Paraglider/wiki/Datapack:-Bargain#bargain-recipe) (UI-based exchange system, interoperable with Heart Container and Stamina Vessel. Used by Goddess Statues and Horned Statue)
+* [Bargain types](https://github.com/Tictim/Paraglider/wiki/Datapack:-Bargain#bargain-type) (New type of bargain in addition to Goddess Statue and Horned Statue. Opening up the bargain UI requires command `/paraglider bargain start` or code.)
+* ![Static Badge](https://img.shields.io/badge/from-21.x-blue) [Wind sources](https://github.com/Tictim/Paraglider/wiki/Datapack:-Wind-Source) (Blocks that produce updraft wind. Can match blocks with either blockstate or block tag, and adjust wind height.)
     * ![Static Badge](https://img.shields.io/badge/20.x-green) This option is available under server config. Adjusting wind height isn't possible, however.
 * ![Static Badge](https://img.shields.io/badge/from-21.x-blue) While not being a full-fledged feature on itself, blocks added to block tag `paraglider:wind_can_pass_through` lets through updraft wind from below. By default, Copper Grates are in this block tag.
