@@ -90,6 +90,8 @@ Adding a new bargain type needs a JSON file at location `[datapack namespace]/pa
 
 * For example, JSON file of default bargain type `paraglider:goddess_statue` is located at `paraglider/paraglider/bargain_types/goddess_statue.json`.
 
+To initiate bargain with custom type, you need a code that calls into `BargainHandler`, Paraglider's internal class that manages all bargain activities. Commands (`/paraglider bargain start`, `/paraglider bargain end`) can also be used to start or end the bargain. Interacting with Goddess Statues and Horned Statue initiates a bargain with fixed bargain type of ID `paraglider:goddess_statue` and `paraglider:horned_statue`, respectively.
+
 ## JSON Format
 
 ```jsonc
