@@ -218,6 +218,19 @@ To apply the changes made to the config, use the following command: `/paraglider
 
 (Note that this config options are intended for advanced uses. If you simply want to disable stamina system altogether, refer to `paraglidingConsumesStamina` in the server config. If you want to add stamina costs to other actions such as running, refer to `runningAndSwimmingConsumesStamina` in the server config, as the mod already has pre-configured settings that emulates the gameplay of LoZ: BotW.)
 
+# In-game Client Settings
+
+Although it is not exactly a "configuration", you can adjust client-side options in-game by using Paraglider Settings key (default: Ctrl + P). In the GUI, you can adjust:
+
+* Stamina Wheel Settings: You can adjust the position of the stamina wheel.
+  * ![Static Badge](https://img.shields.io/badge/from-21.x-blue) You may set an anchor to one corner of the screen, which fixes the widget on the position relative to the anchor. This option is useful for wheel placements aligned to other widgets (such as hotbar), as it will retain the distance better when game window resizes.
+  * ![Static Badge](https://img.shields.io/badge/from-21.x-blue) You may set the direction for extra stamina wheels. (Left, Right, Top, Bottom)
+  * ![Static Badge](https://img.shields.io/badge/from-21.x-blue) Some preset positions are available for quick adjustments.
+* Wind Particle Frequency: You can adjust the amount of updraft wind particles. Defaults to 100%.
+* ![Static Badge](https://img.shields.io/badge/from-26.1.x-darkviolet) Auto-Paragliding: If enabled, jumping off distance while holding the paraglider automatically deploys it. Defaults to ON.
+
+Make sure to save the settings before closing.
+
 # Datapacks
 
 Some features may require datapack for adjustment. Notably, disabling non-village structures requires a datapack to overwrite `has_structure` tags for the respective worldgen structure entries. On Forge and NeoForge, various loot drops can be adjusted using datapacks as well, such as adding 1 in 10 roll for spawner's Spirit Orb loot modifier to further reduce the drops, as demonstrated in [ClockwerkKaiser's datapack](https://www.curseforge.com/minecraft/customization/paragliders-spirit-orb-drop-rate-datapackl). For other examples, refer to Paraglider's own datapack contents in the mod jar file. On Fabric, since loot modifiers are replaced with hardcoded loot injections in code, using datapack to modify these features are not possible, unfortunately.
