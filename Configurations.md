@@ -220,9 +220,11 @@ To apply the changes made to the config, use the following command: `/paraglider
 
 # Datapacks
 
-Some features may require datapack for adjustment. Notably, disabling non-village structures requires a datapack to overwrite `has_structure` tags for the respective worldgen structure entries. On Forge and NeoForge, various loot drops can be adjusted using datapack as well, such as adding 1 in 10 roll for spawner's Spirit Orb loot modifier to further reduce the drops, as demonstrated in [ClockwerkKaiser's datapack](https://www.curseforge.com/minecraft/customization/paragliders-spirit-orb-drop-rate-datapackl). For other examples, refer to Paraglider's own datapack contents in the mod jar file.
+Some features may require datapack for adjustment. Notably, disabling non-village structures requires a datapack to overwrite `has_structure` tags for the respective worldgen structure entries. On Forge and NeoForge, various loot drops can be adjusted using datapacks as well, such as adding 1 in 10 roll for spawner's Spirit Orb loot modifier to further reduce the drops, as demonstrated in [ClockwerkKaiser's datapack](https://www.curseforge.com/minecraft/customization/paragliders-spirit-orb-drop-rate-datapackl). For other examples, refer to Paraglider's own datapack contents in the mod jar file.
 
-![Static Badge](https://img.shields.io/badge/from-21.x-blue) The usage of aforementioned spawner drop adjustment can be considered obsolete, as you can now use fractional values in config file for the same effect. But you can still apply the same method to other loot modifier entries.
+![Static Badge](https://img.shields.io/badge/20.x-green) Notably, disabling Wither Vessel drop requires either de-registering wither loot modifier, or nullifying the effect of `paraglider:wither` loot modifier entry via editing.
+
+![Static Badge](https://img.shields.io/badge/from-21.x-blue) The usage of aforementioned spawner Vessel drop adjustment can be considered obsolete, as you can now use fractional values in the config file for the same effect. But you can still apply the same method to other loot modifier entries.
 
 Some other features available in datapacks include:
 * [Cosmetic recipes](https://github.com/Tictim/Paraglider/wiki/Datapack:-Cosmetic-Recipe) (Transforming one item to another, not consuming other ingredients; used by exchanging Paraglider with Deku Leaf, and variants of Goddess Statues.)
