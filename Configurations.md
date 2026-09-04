@@ -80,7 +80,7 @@ This option does not change the amount of vessels given to each player. Intended
 
 If `true`, Wither will drop heart container(stamina vessel if heart container is disabled) upon death.
 
-![Static Badge](https://img.shields.io/badge/20.x-green) This adjustment can be implemented by editing Paraglider's loot modifier for wither in datapack. See the "Datapacks" section below.
+![Static Badge](https://img.shields.io/badge/20.x-green) This adjustment can be implemented by editing Paraglider's loot modifier for the Wither in datapack. See the "Datapacks" section below.
 
  - **raidGivesVessel** [Default: `true`]
 
@@ -220,9 +220,9 @@ To apply the changes made to the config, use the following command: `/paraglider
 
 # Datapacks
 
-Some features may require datapack for adjustment. Notably, disabling non-village structures requires a datapack to overwrite `has_structure` tags for the respective worldgen structure entries. On Forge and NeoForge, various loot drops can be adjusted using datapacks as well, such as adding 1 in 10 roll for spawner's Spirit Orb loot modifier to further reduce the drops, as demonstrated in [ClockwerkKaiser's datapack](https://www.curseforge.com/minecraft/customization/paragliders-spirit-orb-drop-rate-datapackl). For other examples, refer to Paraglider's own datapack contents in the mod jar file.
+Some features may require datapack for adjustment. Notably, disabling non-village structures requires a datapack to overwrite `has_structure` tags for the respective worldgen structure entries. On Forge and NeoForge, various loot drops can be adjusted using datapacks as well, such as adding 1 in 10 roll for spawner's Spirit Orb loot modifier to further reduce the drops, as demonstrated in [ClockwerkKaiser's datapack](https://www.curseforge.com/minecraft/customization/paragliders-spirit-orb-drop-rate-datapackl). For other examples, refer to Paraglider's own datapack contents in the mod jar file. On Fabric, since loot modifiers are replaced with hardcoded loot injections in code, using datapack to modify these features are not possible, unfortunately.
 
-![Static Badge](https://img.shields.io/badge/20.x-green) Notably, disabling Wither Vessel drop requires either de-registering wither loot modifier, or nullifying the effect of `paraglider:wither` loot modifier entry via editing.
+![Static Badge](https://img.shields.io/badge/20.x-green) Notably, disabling Wither Vessel drop requires either de-registering, or nullifying the effect of `paraglider:wither` loot modifier entry via editing. ![Static Badge](https://img.shields.io/badge/from-21.x-blue) You can disable Wither Vessel drop using server config.
 
 ![Static Badge](https://img.shields.io/badge/from-21.x-blue) The usage of aforementioned spawner Vessel drop adjustment can be considered obsolete, as you can now use fractional values in the config file for the same effect. But you can still apply the same method to other loot modifier entries.
 
