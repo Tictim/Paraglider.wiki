@@ -80,7 +80,7 @@ This option does not change the amount of vessels given to each player. Intended
 
 If `true`, Wither will drop heart container(stamina vessel if heart container is disabled) upon death.
 
-![Static Badge](https://img.shields.io/badge/20.x-green) This adjustment can be implemented by editing Paraglider's loot modifier for the Wither in datapack. See the "Datapacks" section below.
+![Static Badge](https://img.shields.io/badge/20.x-green) Disabling Wither Vessel drop requires either de-registering, or nullifying the effect of `paraglider:wither` loot modifier entry via editing.
 
  - **raidGivesVessel** [Default: `true`]
 
