@@ -1,13 +1,13 @@
 Cosmetic recipes are recipes that do not consume the ingredients. Cosmetic recipes have two kinds of inputs:
 
 * One "main" item,
-* and ![Static Badge](https://img.shields.io/badge/20.x-green) one, or ![Static Badge](https://img.shields.io/badge/from-21.x-blue) one to eight, "reagent" items.
+* and ![20.x](https://img.shields.io/badge/20.x-green) one, or ![from 21.x](https://img.shields.io/badge/from-21.x-blue) one to eight, "reagent" items.
 
-Reagent items do not get consumed during process. The result item will share identical ![Static Badge](https://img.shields.io/badge/20.x-green) NBT data or ![Static Badge](https://img.shields.io/badge/from-21.x-blue) components with the main item, such as custom name, dyes and enchantments.
+Reagent items do not get consumed during process. The result item will share identical ![20.x](https://img.shields.io/badge/20.x-green) NBT data or ![from 21.x](https://img.shields.io/badge/from-21.x-blue) components with the main item, such as custom name, dyes and enchantments.
 
 Cosmetic items won't match the input if the main item is identical to the result item.
 
-# JSON Format ![Static Badge](https://img.shields.io/badge/21.x-blue)
+# JSON Format ![21.x](https://img.shields.io/badge/21.x-blue)
 
 ```jsonc
 {
@@ -31,7 +31,7 @@ Cosmetic items won't match the input if the main item is identical to the result
 }
 ```
 
-# JSON Format ![Static Badge](https://img.shields.io/badge/20.x-green)
+# JSON Format ![20.x](https://img.shields.io/badge/20.x-green)
 
 ```jsonc
 {
