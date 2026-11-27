@@ -213,7 +213,7 @@ For those who wants to remove village structures added by this mod. Requires dat
 
 Note that the structures generated in other places are **NOT** disabled by this option, and requires a datapack to remove.
 
-# Player states config
+# Player States Config
 
 A separate config file for adjusting player states' properties. The config file is named `paraglider-player-states.toml`.
 
