@@ -4,7 +4,7 @@ Bargain is UI-based exchange system used by Goddess Statues and Horned Statue. M
 
 Each bargain recipe adds one entry to the set bargain catalog. Bargain recipes have list of demands and offers, which can be an item, Heart Container, Stamina Vessel, or Essence (player bound pseudo-currency used by Horned Statue).
 
-## JSON Format ![Static Badge](https://img.shields.io/badge/21.x-blue)
+## JSON Format ![21.x](https://img.shields.io/badge/21.x-blue)
 
 ```jsonc
 {
@@ -44,7 +44,7 @@ Each bargain recipe adds one entry to the set bargain catalog. Bargain recipes h
 }
 ```
 
-## JSON Format ![Static Badge](https://img.shields.io/badge/20.x-green)
+## JSON Format ![20.x](https://img.shields.io/badge/20.x-green)
 
 ```jsonc
 {
