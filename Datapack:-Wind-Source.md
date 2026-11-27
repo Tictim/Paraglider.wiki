@@ -1,4 +1,4 @@
-![Static Badge](https://img.shields.io/badge/20.x-green) This datapack feature is available only in 21.x+. For 20.1, a reduced version of this option is available under [server config](https://github.com/Tictim/Paraglider/wiki/Configurations#server-config-paraglider-servertoml).
+![20.x](https://img.shields.io/badge/20.x-green) This datapack feature is available only in 21.x+. For 20.1, a reduced version of this option is available under [server config](https://github.com/Tictim/Paraglider/wiki/Configurations#server-config-paraglider-servertoml).
 
 Wind source is a matcher for blocks that produces updraft wind. By default, only fires and lit campfires can produce updraft. But datapacks can add wind sources for any blocks, with adjustable wind height, as well as modifying preexisting wind sources of fires and campfires.
 
